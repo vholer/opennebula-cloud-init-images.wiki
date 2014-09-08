@@ -40,6 +40,8 @@ Choose your locales, e.g.:
 In target disk/partition dialog choose to load (VirtIO) drivers from
 CD-ROM, **UNHIDE** uncompatible drivers and choose **all** to install.
 
+[[images/w8.png]]
+
 When drivers are installed, choose the primary hard-disk and process
 the first installation phase when all files are transfered from
 installation CD-ROM on target disk and virtual machine is shut down.
