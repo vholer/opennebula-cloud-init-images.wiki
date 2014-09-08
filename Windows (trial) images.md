@@ -42,10 +42,9 @@ CD-ROM, **UNHIDE** uncompatible drivers and choose **all** to install.
 
 [[images/w8.png]]
 
-When drivers are installed, choose the primary hard-disk and process
-the first installation phase when all files are transfered from
-installation CD-ROM to target disk. Virtual machine is then shut down
-and Windows image is nearly ready.
+When drivers are installed, choose the hard-disk and continue with first
+installation phase when all files are transfered from CD-ROM to target disk.
+Virtual machine is then shut down and Windows image is nearly ready.
 
 Installation will be finished on each cloud image instantiation.
 This ensures a trial period begins when each virtual machine starts
