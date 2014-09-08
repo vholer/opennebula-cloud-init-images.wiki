@@ -44,11 +44,12 @@ CD-ROM, **UNHIDE** uncompatible drivers and choose **all** to install.
 
 When drivers are installed, choose the primary hard-disk and process
 the first installation phase when all files are transfered from
-installation CD-ROM on target disk and virtual machine is shut down.
-After shutdown, the Windows image is nearly ready. On each cloud
-image instantiation the installation will be finished. This ensures
-the Windows trial period starts when each cloud instance runs for the
-first time and not when image was created.
+installation CD-ROM to target disk. Virtual machine is then shut down
+and Windows image is nearly ready.
+
+Installation will be finished on each cloud image instantiation.
+This ensures a trial period begins when each virtual machine starts
+for the first time and not when image was created.
 
 #### Compress image
 
