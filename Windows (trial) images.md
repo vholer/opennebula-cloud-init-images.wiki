@@ -6,7 +6,7 @@ Get
  * [Windows 7 SP1 Professional](http://www.softpedia.com/get/System/OS-Enhancements/Windows-7.shtml)
  * [Windows 8.1 Enterprise](http://www.microsoft.com/en-us/evalcenter/evaluate-windows-8-1-enterprise)
 * latest Windows [VirtIO drivers](http://alt.fedoraproject.org/pub/alt/virtio-win/latest/images/bin/)
-* local QEMU/KVM with `qemu-img` tool
+* local QEMU/KVM and `qemu-img` tool
 
 # Steps
 
