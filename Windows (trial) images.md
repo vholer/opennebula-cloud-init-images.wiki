@@ -46,9 +46,9 @@ When drivers are installed, choose the hard-disk and continue with first
 installation phase where all files are transfered from CD-ROM to target disk.
 Virtual machine is then shut down and Windows image is nearly ready.
 
-Installation will be finished on each cloud image instantiation.
-This ensures a trial period begins when each virtual machine starts
-for the first time and not when image was created.
+Installation will be finished on each cloud image instantiation, takes
+just few minutes. This ensures a trial period begins when each virtual
+machine starts for the first time and not when image was created.
 
 #### Compress image
 
