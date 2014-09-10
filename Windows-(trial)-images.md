@@ -10,6 +10,8 @@ Get
 
 # Steps
 
+Create empty image. Run installer, load all VirtIO drivers, let installer copy all data into image and during first machine reboot stop virtual machine and deploy this image with partially installed Windows into cloud.
+
 #### Create image
 
 Create empty QCOW2 image:
