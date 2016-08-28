@@ -1,1 +1,2 @@
 * [CentOS 7](https://github.com/CentOS/sig-cloud-instance-build/blob/master/cloudimg/CentOS-7-x86_64-GenericCloud-201606-r1.ks)
+* [Fedora](https://git.fedorahosted.org/cgit/spin-kickstarts.git/tree/fedora-cloud-base.ks)
